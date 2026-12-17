@@ -1,0 +1,110 @@
+---
+title: "`segue` index inventory"
+author:
+  - name: Clémentine Cottineau-Mugadza
+    orcid: 0000-0002-2452-3901
+    email: c.cottineau@tudelft.nl
+    
+date: today  
+format:
+  html:
+    toc: true
+    html-math-method: katex
+    
+editor: visual
+bibliography: index_inventory.bib 
+csl: apa.csl
+link-citations: true
+theme: united 
+---
+
+# Description
+
+The index inventory is the foundation on which the `segue` package assists R users with the selection of segregation indices, based on their intrinsic and statistical properties.
+
+## Metadata
+
+### General information 
+
+- Index_name: Original or most used name of the index in the comparative literature [@massey1988].
+- Index_notation: Original or most used name of the index in the comparative literature [@massey1988].
+- Simple definition: definition of how segregation is measured or what it corresponds to with simple terms, reformulated from comparative literature [@massey1988].
+- Reference: in-text citation of the reference used to cite index definition.
+- Bibtex_ref: bibtex code of the reference in the [index_inventory.bibtex](https://github.com/segue-community/segue/data/index_inventory/index_inventory.bib) file attached to the data.
+
+### Index basics
+
+- Dimension: dimension of segregation addressed by the index, as proposed by [@massey1988]: Evenness, exposure, concentration, centralization, and clustering.
+- Related_concept: related concept of mathematical object used to define the segregation index (e.g. Lorenz curve or entropy).
+- Data_type: type of data used to compute the index.
+- Latex_formula_original: LaTeX script to write index formula as it appears in comparative literature [@massey1988].
+- Latex_formula_harmonised: LaTeX script to write index formula with harmonised notation across the entire inventory.
+- Min_value: minimum value of the index (low/no segregation).
+- Max_value: maximum value of the index (high/max segregation).
+
+
+### Index properties
+
+- Is_spatial: indicates whether the segregation index accounts for spatial configuration of local units (cf. checkerboard problem).
+- Is_multigroup: indicates whether the segregation index is multigroup. If so, segregation is determine accounting for all groups at once.
+- Is_decomposable: indicates whether the segregation index can be decomposed into contributing parts (e.g. geographical units). 
+- Transfers_principle: indicates whether the segregation index satisfies the transfers principle [@james1985measures]. 
+- Compositional_invariance: indicates whether the segregation index satisfies the compositional invariance principle [@james1985measures]. If so, the index is insensitive to the relative number of minority members (P).
+- Size_Invariance: indicates whether the segregation index satisfies the size invariance principle [@james1985measures]. If so, the index remains unchanged if group numbers are multiplied by a constant.
+- Organizational_equivalence: indicates whether the segregation index satisfies the organisation invariance principle [@james1985measures]. If so, the combination of units with the same group composition does not change the value of the index.
+
+### R implementations
+
+- In segue: indicates whether the segregation index can be computed within the `segue` R package [@segue].
+- In_OasisR: indicates whether the segregation index can be computed within the `OasisR` R package [@tivadar_oasisr_2019].
+- In_divseg: indicates whether the segregation index can be computed within the `divseg` R package [@divseg].
+- In_segregation: indicates whether the segregation index can be computed within the `segregation` R package [@elbers_method_2023].	
+- In_seg: indicates whether the segregation index can be computed within the `seg` R package [@hong2014seg].	
+- In_mutualinf: indicates whether the segregation index can be computed within the `mutualinf` R package [@fuentealba2023mutualinf].
+- In_ineq: indicates whether the segregation index can be computed within the `ineq` R package [@zeileis2009package].	
+
+
+### References
+
+::: {#refs}
+:::
+
+## Credits
+
+This inventory was created by [Clémentine Cottineau-Mugadza](https://github.com/ClementineCttn), with the collaboration of early [segue community](https://github.com/segue-community) members, using existing literature.
+
+## License
+
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/segue-community/.github/blob/main/profile/LICENSE).
+
+When reusing the materials, please provide attribution to the original authors and link back to this repository.
+
+## How to cite
+
+<!-- BibTeX -->
+<button class="btn btn-info" type="button" data-bs-toggle="collapse" data-bs-target="#test2022paper" aria-expanded="false" aria-controls="test2022paper">
+  BibTeX
+</button>
+<div class="collapse" id="test2022paper">
+  <br>
+  <div class="card card-body">
+  
+```{r}
+#| echo: false
+#| class-output: "sourceCode bibtex"
+
+bib <-
+"@misc{index_inventory,
+    title        = {Segue package Segregation index inventory},
+    author       = {Cottineau-Mugadza, Clémentine and Segue community},
+    year         = 2026,
+    url          = {https://github.com/segue-community/segue/data/index_inventory}
+}"
+
+cat(bib, sep = "\n")
+```
+  </div>
+</div>
+
+
+

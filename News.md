@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 - .R files architecture (package design)
 - package description
+- index inventory files (data, bibtex, readme)
 
 ### Changed
 
