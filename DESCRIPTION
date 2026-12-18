@@ -26,6 +26,9 @@ Description: This package is a community-led initiative to assist with segregati
 License: Apache License (>= 2)
 Encoding: UTF-8
 Suggests: 
+    knitr,
+    rmarkdown,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
+VignetteBuilder: knitr
 Config/roxygen2/version: 8.1.2

@@ -1,0 +1,26 @@
+---
+title: "segue"
+author: "Author(s) Name(s)"
+date: '`r Sys.Date()`'
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{segue}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+# Introduction
+
+This is the main vignette of the `segue` package.  
+It will appear under the "Get Started" entry on the website.   
+
+```{r setup}
+library(segue)
+```

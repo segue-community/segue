@@ -1,0 +1,35 @@
+---
+title: "Documentation on a Specific Subject"
+author: "Author(s) Name(s)"
+date: '`r Sys.Date()`'
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{a_vignette}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+
+# Intro
+
+This is another vignette. 
+
+
+```sh
+      _    _
+     /=\""/=\
+    (=(0_0 |=)__
+     \_\ _/_/   )
+ segue /_/   _  /\
+      |/ |\ || |
+         ~ ~  ~
+
+```
+
